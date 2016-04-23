@@ -6,6 +6,8 @@ To track and interpret mouse / drag strokes to 4 directions.
 
 **Android**: [TRY IT](http://www.luisjavierlopezarredondo.com/gesture_tracker/demo/)
 
+![](http://www.luisjavierlopezarredondo.com/gesture_tracker/demo/img/background.png)
+
 # How to integrate...
 
 1. Add to the project hierarchy the prefab: **Plugins/GTGetureTracker/assets/prefabs/Gesture**
