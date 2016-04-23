@@ -1,35 +1,28 @@
-A.K.A: ljTranslator
 
-ljTranslator is a real time translator package for Unity3D.
 
-Multiplatform, includes all the necessary to build your app, even as WebPlayer. 
+# The simplest gesture tracker
 
-# Getting Started
+To track and interpret mouse / drag strokes to 4 directions.
 
-**Web Player Demo**: [TRY IT](http://www.luisjavierlopezarredondo.com/ljTranslator/translator.html)
+**Android**: [TRY IT](http://www.luisjavierlopezarredondo.com/gesture_tracker/demo/)
 
-# How to run Demos
+# How to integrate...
 
-Demo includes examples of translator engines you can use:
+1. Add to the project hierarchy the prefab: **Plugins/GTGetureTracker/assets/prefabs/Gesture**
+2. Inherit from **GTParser**.
+3. Implements the method: `protected abstract void Do (GTGestureTracker tracker, int index, bool ended);`
+4. Add your component to an object in your project.
 
-* Dummy: tranlation is equal to original text.
-* Prefix: a prefix is added to the original text.
-	
-To run it with **Microsoft Translator**:
+You can customize the elements in its hierarchy.
 
-1. Register your app following the steps at: [Walkthrough: Signing up for Microsoft Translator and getting your credentials](http://blogs.msdn.com/b/translation/p/gettingstarted1.aspx)
-2. From step 1, take your **client_id** and **client_secret**.
-3. Use previous data to configure your translator when running the demo scenes.
+**Toggle stroke drawing**: add / remove the component in the hierarchy `Gesture/Canvas/gestureTracker -> Line Drawer`
 
-# Step by Step (coding)
-
-1. [[Init|ljTranslator-Snippets-(Init)]]
-2. [[Translate|ljTranslator-Snippets-(Translate)]]
-3. [[Detect|ljTranslator-Snippets-(Detect)]]
+_protected abstract void Do (GTGestureTracker tracker, int index, bool ended);_
+* tracker: the tracker object.
+* index: the index of the list `Patterns` that matches with the input, -1 if no matching.
+* ended: true, if the drawing finished, false in other case.
 
 # Releases
 
-2014-02-23: 1.0.0:
-* Integrated to Microsoft Translator.
-* Multiplatform.
-* Web proxy included.
+2016-04-23: 1.0.0:
+* First release.
